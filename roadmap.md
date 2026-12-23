@@ -3,7 +3,7 @@
 ## Public GitHub delivery (Keylon6, 23 Dec)
 - [x] Create a separate public repository on lykhomanruslan without modifying existing repositories
 - [x] Write the README with real app screenshots, setup instructions and the YouTube demo
-- [ ] Upload a clean source snapshot excluding secrets, customer uploads and generated output; verify GitHub contents
+- [x] Upload a clean source snapshot excluding secrets, customer uploads and generated output; all 576 file hashes match GitHub and the README's five screenshots/video thumbnail load
 
 ## Photo and selector fixes (Keylon6, 8 Nov)
 - [x] Remove blanket LinkedIn photo exclusion; verify public-page image provenance, add dedicated portrait search and saved-person photo retry; 17 tests pass and real research/retry verified
